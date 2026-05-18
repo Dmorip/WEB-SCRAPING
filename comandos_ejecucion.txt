@@ -1,0 +1,26 @@
+# Comandos para ejecutar el pipeline completo de scraping y API
+# Fecha de creación: 12 de mayo de 2026
+
+# 1. Navegar al directorio del proyecto
+cd E:\PROYECTOS_GENERAL\Practica_scraping
+
+# 2. Activar el entorno virtual
+& E:\PROYECTOS_GENERAL\Practica_scraping\.venv\Scripts\Activate.ps1
+
+# 3. Ejecutar el pipeline completo (scraping + procesamiento)
+# (opcional)
+python pipeline.py
+
+# 4. Una vez completado el pipeline, ejecutar la API
+uvicorn API.main:app --reload --host 127.0.0.1 --port 8000
+
+# Notas:
+# - El pipeline puede tomar tiempo (dependiendo de la velocidad de internet)
+# - La API se ejecutará en http://127.0.0.1:8000
+# - Documentación interactiva en http://127.0.0.1:8000/docs
+# - Endpoints disponibles:
+#   - GET /health
+#   - GET /gold/kpis
+#   - GET /gold/marcas
+#   - GET /gold/procesadores
+#   - GET /gold/nombre_canonico

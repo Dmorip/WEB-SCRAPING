@@ -1,0 +1,96 @@
+# ==========================================
+# Archivos de entorno virtual y dependencias
+# ==========================================
+.venv/
+venv/
+ENV/
+env/
+/pip-wheel-metadata/
+.poetry/
+.pdm/
+.fscv/
+
+# ==========================================
+# Caché de Python y archivos compilados
+# ==========================================
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==========================================
+# Distribución y empaquetado (Build / Publish)
+# ==========================================
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==========================================
+# Configuración del Editor / IDE
+# ==========================================
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm / IntelliJ
+.idea/
+
+# Jupyter Notebooks (archivos temporales)
+.ipynb_checkpoints
+
+# ==========================================
+# Variables de entorno y secretos (¡CRÍTICO!)
+# ==========================================
+.env
+.env.local
+.env.*
+!.env.example
+secrets.json
+
+# ==========================================
+# Pruebas, Cobertura y Linters (Testing / QA)
+# ==========================================
+.htmlcov/
+.tox/
+.nosexy/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# Logs y Bases de Datos locales
+# ==========================================
+*.log
+*.sqlite3
+*.db
+
+# ==========================================
+# Sistema Operativo
+# ==========================================
+.DS_Store
+Thumbs.db
