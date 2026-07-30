@@ -1,6 +1,7 @@
 # Práctica Scraping de Laptops
 
 Proyecto de scraping y análisis de precios de laptops que extrae datos de tiendas en línea, limpia los datos, los guarda en una base de datos PostgreSQL y expone métricas mediante una API REST.
+2da parte del proyecto https://github.com/Dmorip/WEB-SCRAPING-FRONTEND.git
 
 ## Descripción
 
